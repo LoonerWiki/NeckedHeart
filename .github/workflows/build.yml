@@ -44,7 +44,7 @@ jobs:
           printf '%s %s (%s)\nCommit: %s\n\nCopy %s to the same path under your game folder with BepInEx 5 installed.\n' \
             "$PLUGIN" "$version" "$label" "$GITHUB_SHA" "$dll" > "$PLUGIN.txt"
           zip -q -MM "dist/$archive" "$dll" "$PLUGIN.txt" README.md \
-            "Unity/$PLUGIN.png" docs/Shape-reference.png "docs/Wiki tan Money.webp"
+            "Unity/$PLUGIN.png" docs/Shape-reference.png "Wiki tan Money.webp"
           unzip -p "dist/$archive" README.md | cmp - README.md
           cd dist
           unzip -t "$archive"
