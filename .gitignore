@@ -1,0 +1,37 @@
+# Local builds and downloads
+/out/
+/bin/
+/obj/
+/dist/
+/artifacts/
+*.dll
+*.pdb
+*.mdb
+*.so
+*.so.*
+*.exe
+*.zip
+*.nupkg
+*.bin
+*.bytes
+
+# Game files, loader, logs and local settings
+/BepInEx/
+/BalloonPumpSimulator_Data/
+/BalloonPumpSimulator.x86_64
+/CustomCharacters/
+/UnityPlayer.*
+/doorstop_config.ini
+*.log
+*.tmp
+*.user
+*.suo
+*.bak
+*.key
+.env
+.env.*
+.idea/
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
