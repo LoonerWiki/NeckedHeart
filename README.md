@@ -56,7 +56,7 @@ See the [Unity integration guide](docs/Integration.md) for the three poses, solv
 If you enjoy what you see here and would like to support me, you can use these links to donate to me: [Ko-fi](https://ko-fi.com/lnrwk), [Buy Me a Coffee](https://buymeacoffee.com/loonerwikif), or [PayPal](https://paypal.me/loonerwikisupport). Thank you for your consideration, and I do hope you enjoy what I did.
 
 <p align="center">
-  <img src="docs/Wiki%20tan%20Money.webp" alt="Wiki-tan with money" width="256">
+  <img src="Wiki%20tan%20Money.webp" alt="Wiki-tan with money" width="256">
 </p>
 
 **Contact LoonerWiki:** [GitHub](https://github.com/LoonerWiki) · [X](https://x.com/loonerwiki) · [Bluesky](https://bsky.app/profile/loonerwiki.bsky.social) · [Telegram channel](https://t.me/loonerwiki) · Discord: `loonerwiki`
